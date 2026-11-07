@@ -2,6 +2,7 @@
 #import "/_sablon/sablon.typ": ders
 #import "/hafta-05/hafta-05.typ": icerik as hafta_05
 #import "/hafta-06/hafta-06.typ": icerik as hafta_06
+#import "/hafta-07/hafta-07.typ": icerik as hafta_07
 #let eski_hafta(yol, n) = for i in range(1, n + 1) { page(margin: 0pt, header: none, footer: none, image(yol, page: i, width: 100%)) }
 #show: ders.with(birlesik: true, kapak: false)
 
@@ -12,3 +13,5 @@
 #hafta_05
 #pagebreak()
 #hafta_06
+#pagebreak()
+#hafta_07

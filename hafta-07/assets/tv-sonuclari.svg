@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="190" viewBox="0 0 660 190">
+  <g fill="none" stroke="#203957" stroke-width="2">
+    <path d="M220 95 L350 30 M220 95 L350 95 M220 95 L350 160"/>
+  </g>
+  <g fill="#203957" font-family="Libertinus Serif, serif" font-size="23">
+    <text x="10" y="102">Deneyin sonucu</text>
+    <text x="375" y="37">H — Haber</text>
+    <text x="375" y="102">B — Belgesel</text>
+    <text x="375" y="167">T — Tartışma</text>
+  </g>
+</svg>

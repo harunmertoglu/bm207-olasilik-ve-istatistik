@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="215" viewBox="0 0 820 215">
+  <g fill="none" stroke="#203957" stroke-width="2">
+    <path d="M140 108 L335 45 M140 108 L335 172"/>
+  </g>
+  <g font-family="Libertinus Serif, serif" font-size="23">
+    <g fill="#203957">
+      <text x="5" y="115">Paket seçimi</text>
+      <text x="355" y="40">A: 4 kusurlu, 6 kusursuz</text>
+      <text x="355" y="75">P(X = 3 | A)</text>
+      <text x="355" y="167">B: 1 kusurlu, 9 kusursuz</text>
+      <text x="355" y="202">P(X = 3 | B)</text>
+    </g>
+    <g fill="#386F9B">
+      <text x="205" y="55">0,30</text>
+      <text x="205" y="172">0,70</text>
+    </g>
+  </g>
+</svg>
