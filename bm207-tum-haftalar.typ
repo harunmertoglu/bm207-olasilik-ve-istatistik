@@ -5,6 +5,7 @@
 #import "/hafta-07/hafta-07.typ": icerik as hafta_07
 #import "/hafta-10/hafta-10.typ": icerik as hafta_10
 #import "/hafta-11/hafta-11.typ": icerik as hafta_11
+#import "/hafta-13/hafta-13.typ": icerik as hafta_13
 #let eski_hafta(yol, n) = for i in range(1, n + 1) { page(margin: 0pt, header: none, footer: none, image(yol, page: i, width: 100%)) }
 #show: ders.with(birlesik: true, kapak: false)
 
@@ -21,3 +22,5 @@
 #hafta_10
 #pagebreak()
 #hafta_11
+#pagebreak()
+#hafta_13
